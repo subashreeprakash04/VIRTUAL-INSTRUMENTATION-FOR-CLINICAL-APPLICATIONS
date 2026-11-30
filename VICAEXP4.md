@@ -1,4 +1,4 @@
-#  Experiment 4 – Sum of 'n' Natural Numbers using WHILE Loop in LabVIEW
+##  Experiment 4 – Sum of 'n' Natural Numbers using WHILE Loop in LabVIEW
 
 ##  Aim
 To find the sum of 'n' natural numbers using a WHILE loop in LabVIEW.
