@@ -1,4 +1,4 @@
-#  Experiment 3 – Sum of 'n' Numbers using FOR Loop in LabVIEW
+##  Experiment 3 – Sum of 'n' Numbers using FOR Loop in LabVIEW
 
 ##  Aim
 To find the sum of 'n' numbers using a FOR loop in LabVIEW.
