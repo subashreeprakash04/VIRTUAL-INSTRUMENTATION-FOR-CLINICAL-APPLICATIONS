@@ -1,4 +1,4 @@
-#  Experiment 1 – Basic Arithmetic Operations using LabVIEW
+##  Experiment 1 – Basic Arithmetic Operations using LabVIEW
 
 ##  Aim
 To perform basic arithmetic operations (Addition, Subtraction, Multiplication, Division) using LabVIEW.
